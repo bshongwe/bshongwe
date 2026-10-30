@@ -22,20 +22,15 @@ Currently building enterprise-grade platforms within fintech and marketplace dom
 
 ## 💼 Current Role
 
-### Intermediate Backend Software Engineer
+### Software Engineer
 
 Building cloud-native marketplace infrastructure using:
 
 - Java | Spring
-- Ruby on Rails
-- Go
-- Laravel | PHP
-- JavaScript | TypeScript | Next.js | Nest.js | React.js
 - Kubernetes
 - Docker
 - AWS | Azure | OCI | GCP
 - gRPC | REST | SOAP
-- PayFast | Paystack
 
 ### Recent Impact
 
