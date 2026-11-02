@@ -22,7 +22,7 @@ Currently building enterprise-grade platforms within fintech and marketplace dom
 
 ## 💼 Current Role
 
-### Software Engineer
+### Software Engineer @ Capitec Limited
 
 Building cloud-native marketplace infrastructure using:
 
