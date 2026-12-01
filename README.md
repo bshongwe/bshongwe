@@ -27,9 +27,10 @@ Currently building enterprise-grade platforms within fintech and marketplace dom
 Building cloud-native marketplace infrastructure using:
 
 - Java | Spring
+- C# | .NET
 - Kubernetes
 - Docker
-- AWS | Azure | OCI | GCP
+- AWS | Azure | GCP | IBM
 - gRPC | REST | SOAP
 
 ### Recent Impact
